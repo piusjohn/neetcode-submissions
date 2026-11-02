@@ -5,5 +5,5 @@ class Solution:
                 for k in range(len(nums)):
                     if i < j < k and nums[i] < nums[j] < nums[k]:
                         return True
-                    
-                        return False
+        return False  
+                        
