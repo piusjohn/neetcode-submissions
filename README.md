@@ -224,5 +224,6 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 ## Dynamic Programming
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/piusjohn/neetcode-submissions/tree/master/0049-group-anagrams) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/piusjohn/neetcode-submissions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 <!---LeetCode Topics End-->
